@@ -1,0 +1,12 @@
+video_id,candidate_id,start_sec,end_sec,human_label,notes,hard_case
+# Format:
+# video_id      - the video ID in the database
+# candidate_id  - the candidate clip ID
+# start_sec     - clip start (float)
+# end_sec       - clip end (float)
+# human_label   - standalone | context_dependent | weak
+# notes         - reviewer notes
+# hard_case     - true | false (true = "as I said earlier", pronoun opening, etc.)
+#
+# Add labeled rows below after running the pipeline on your demo videos.
+# Aim for 5-10 labeled clips per video, with at least 2 hard cases per video.
