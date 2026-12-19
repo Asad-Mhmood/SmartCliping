@@ -32,11 +32,12 @@ class Settings(BaseSettings):
     # -------------------------------------------------------------------
     # LLM
     # -------------------------------------------------------------------
-    llm_model: str = "gemini/gemini-1.5-flash"   # swap via env, e.g. groq/llama3-8b-8192
+    llm_model: str = "gpt-4o-mini"   # or gpt-4o, groq/llama-3.3-70b-versatile, gemini-1.5-flash
     llm_temperature: float = 0.1
     llm_max_tokens: int = 2048
 
     # API keys — set in .env, never committed
+    openai_api_key: str = ""
     google_api_key: str = ""
     groq_api_key: str = ""
     openrouter_api_key: str = ""

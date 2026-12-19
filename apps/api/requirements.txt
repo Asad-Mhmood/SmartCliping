@@ -4,29 +4,21 @@ uvicorn[standard]==0.29.0
 python-multipart==0.0.9
 aiofiles==23.2.1
 sqlalchemy==2.0.30
-pydantic==2.7.1
-pydantic-settings==2.2.1
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
 httpx==0.27.0
 python-dotenv==1.0.1
 
-# LLM orchestration
-litellm>=1.40.0
-langgraph>=0.1.5
-langchain-core>=0.2.5
+# LLM client
+openai>=1.0.0
 
-# Transcription (requires FFmpeg installed separately)
-faster-whisper>=1.0.0
-
-# Video processing
+# Audio/Video processing (comment out if you get compilation errors)
+numpy>=1.24.0,<2.0.0
 opencv-python-headless>=4.9.0
 mediapipe>=0.10.30
 
-# Scene detection (optional for advanced topic boundaries)
-# scenedetect[opencv]>=0.6.4
-
-# Embeddings (optional - only needed for advanced similarity checks)
-# sentence-transformers>=3.0.0
-# chromadb>=0.5.0
+# Transcription (comment out if you get compilation errors)
+openai-whisper>=20231117
 
 # YouTube publishing (optional, feature-flagged off by default)
 # google-auth>=2.29.0
