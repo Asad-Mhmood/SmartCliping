@@ -1,26 +1,34 @@
+# Core API dependencies
 fastapi==0.111.0
 uvicorn[standard]==0.29.0
 python-multipart==0.0.9
 aiofiles==23.2.1
 sqlalchemy==2.0.30
-alembic==1.13.1
 pydantic==2.7.1
 pydantic-settings==2.2.1
 httpx==0.27.0
 python-dotenv==1.0.1
 
-# pipeline deps (also used by workers)
-faster-whisper==1.0.2
-scenedetect[opencv]==0.6.4
-opencv-python-headless==4.9.0.80
-mediapipe==0.10.14
-litellm==1.40.0
-langgraph==0.1.5
-langchain-core==0.2.5
-sentence-transformers==3.0.0
-chromadb==0.5.0
+# LLM orchestration
+litellm>=1.40.0
+langgraph>=0.1.5
+langchain-core>=0.2.5
+
+# Transcription (requires FFmpeg installed separately)
+faster-whisper>=1.0.0
+
+# Video processing
+opencv-python-headless>=4.9.0
+mediapipe>=0.10.30
+
+# Scene detection (optional for advanced topic boundaries)
+# scenedetect[opencv]>=0.6.4
+
+# Embeddings (optional - only needed for advanced similarity checks)
+# sentence-transformers>=3.0.0
+# chromadb>=0.5.0
 
 # YouTube publishing (optional, feature-flagged off by default)
-google-auth==2.29.0
-google-auth-oauthlib==1.2.0
-google-api-python-client==2.129.0
+# google-auth>=2.29.0
+# google-auth-oauthlib>=1.2.0
+# google-api-python-client>=2.129.0
