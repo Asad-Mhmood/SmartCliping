@@ -1,9 +1,10 @@
-from setuptools import setup, find_packages
+from setuptools import setup
 
 setup(
-    name="schemas",
+    name="clip-strategist-schemas",
     version="0.1.0",
-    packages=find_packages(),
+    packages=["schemas"],
+    package_dir={"schemas": "."},
     install_requires=[
         "pydantic>=2.10.0",
     ],
