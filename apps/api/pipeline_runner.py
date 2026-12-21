@@ -18,7 +18,8 @@ sys.path.insert(0, str(_root / "workers" / "pipeline"))
 sys.path.insert(0, str(_root / "packages" / "schemas"))
 sys.path.insert(0, str(_root / "packages" / "agent"))
 
-from database import SessionLocal, VideoRow, VideoStatus
+from database import SessionLocal, VideoRow
+from schemas import VideoStatus
 
 logger = logging.getLogger(__name__)
 

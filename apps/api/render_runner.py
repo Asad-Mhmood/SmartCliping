@@ -14,7 +14,8 @@ _root = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(_root / "workers" / "pipeline"))
 sys.path.insert(0, str(_root / "packages" / "schemas"))
 
-from database import CandidateRow, RenderRow, RenderStatus, SessionLocal, VideoRow
+from database import CandidateRow, RenderRow, SessionLocal, VideoRow
+from schemas import RenderStatus
 
 logger = logging.getLogger(__name__)
 
